@@ -7,7 +7,7 @@ This is the default security policy of Safe Labs GmbH for the repositories in th
 | What you found | Where it goes |
 | --- | --- |
 | A vulnerability in code in this organization, or in a service operated by Safe Labs (Safe{Wallet} web and mobile, backend services and APIs, SDKs, deployment registries, infrastructure code) | This policy. See [Reporting a Vulnerability](#reporting-a-vulnerability). |
-| A vulnerability in the Safe Smart Account contracts or modules | The Safe Ecosystem Foundation, which maintains them in a separate organization and runs its own bug bounty program. See <https://docs.safe.global/advanced/smart-account-bug-bounty>. |
+| A vulnerability in the Safe Smart Account contracts or modules | The Safe Ecosystem Foundation, which maintains them in a separate organization and runs its own bug bounty program. See <https://docs.safefoundation.org/security/bug-bounty>. |
 | A vulnerability in a third-party Safe App, a fork, or a project that integrates Safe | The maintainers of that project. |
 | A phishing site or an account impersonating Safe | `security@safe.global`, with the address of the site or account. |
 | A bug with no security impact | A public issue on the affected repository. |
