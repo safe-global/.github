@@ -17,7 +17,7 @@ We welcome bug fixes, tests, documentation improvements, and features that fit t
 
 We do not accept:
 
-- Pull requests that only fix a typo, change wording, or reformat code. They are typically automated activity. If you find a typo, open an issue. This includes pull requests that fix one.
+- Pull requests that only fix a typo, change wording, or reformat code. They are typically automated activity. If you find a typo, open an issue.
 - Large refactors or redesigns that were not discussed first.
 - Changes to dependencies, lockfiles, CI workflows, or build and release scripts that were not agreed in an issue first.
 - Changes without tests where tests are possible, or without a meaningful description.
@@ -31,7 +31,7 @@ Each repository states its license in its `LICENSE` file, and in a `NOTICE` file
 
 By submitting a pull request, you agree that your contribution is licensed under the license in that repository's `LICENSE` file as it stands when your pull request is merged. If the repository has no license file, ask in an issue before you contribute. Only submit work that you have the right to submit, including code written with AI tools or copied from elsewhere.
 
-Where a repository requires a Contributor License Agreement (CLA), a check on your pull request asks you to sign it. You sign by posting a comment on the pull request. Your GitHub username and signature are stored in a public repository. Read the agreement before you sign. If its link does not load, do not sign, and tell us in the pull request. Your pull request cannot be merged until you have signed.
+Where a repository requires a [Contributor License Agreement (CLA)](https://safe.global/cla), a check on your pull request asks you to sign it. You sign by posting a comment on the pull request. Your GitHub username and signature are stored in a public repository. Read the agreement before you sign. If its link does not load, do not sign, and tell us in the pull request. Your pull request cannot be merged until you have signed.
 
 ## Making a Change
 
@@ -40,6 +40,7 @@ Where a repository requires a Contributor License Agreement (CLA), a check on yo
 3. Keep the change focused. One pull request addresses one bug, feature, or improvement.
 4. Follow the existing code style, and run the linters and tests locally.
 5. Add or update tests for the behavior you change, and update the documentation where behavior changes.
+6. Add a changelog or changeset entry where the repository requires one.
 
 ## Opening a Pull Request
 
