@@ -17,7 +17,7 @@ We welcome bug fixes, tests, documentation improvements, and features that fit t
 
 We do not accept:
 
-- Pull requests that only fix a typo, change wording, or reformat code. They are typically automated activity. If you find a typo, open an issue. This includes pull requests that fix one.
+- Pull requests that only fix a typo, change wording, or reformat code. They are typically automated activity. If you find a typo, open an issue.
 - Large refactors or redesigns that were not discussed first.
 - Changes to dependencies, lockfiles, CI workflows, or build and release scripts that were not agreed in an issue first.
 - Changes without tests where tests are possible, or without a meaningful description.
